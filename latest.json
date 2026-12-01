@@ -1,16 +1,16 @@
 {
-  "version": "v374",
-  "notes": "UX-Feinschliff: einheitliche Aufklapp-Pfeile, Pflicht-/optional-Kennzeichnung in Formularen, Geburtsdatum als Tag/Monat/Jahr, Beleg-Knopf erklärt, was fehlt.",
+  "version": "v377",
+  "notes": "Depot: Positionen kommen jetzt auch bei der ING an (Depot ohne Kontenübersicht), Abrufstatus fürs Depot; Anlageklassen je Wertpapier (Schätzung, Mischfonds, eigene Einstufung) fließen in die Asset-Allokation; kompakte Fälligkeiten-Karte.",
   "platforms": {
     "mac": {
-      "download_url": "https://raw.githubusercontent.com/Dane03/familyfinance-releases/main/familyfinance-v374.zip",
-      "sha256": "b8a24b332b20cc849f5916be17a1a51340b3d5a38f7b8b1b584f693c309efa20",
-      "upload_as": "familyfinance-v374.zip"
+      "download_url": "https://raw.githubusercontent.com/Dane03/familyfinance-releases/main/familyfinance-v377.zip",
+      "sha256": "e0d34b88d4b453503a86d07dcec93b818c46aca9246be8a73eb428f2f5545d2f",
+      "upload_as": "familyfinance-v377.zip"
     },
     "windows": {
-      "download_url": "https://raw.githubusercontent.com/Dane03/familyfinance-releases/main/familyfinance-windows-v374.zip",
-      "sha256": "7544f013f61445ec299e0b539f6f27ebc0b0d6053ff528f27fc78f99e042efee",
-      "upload_as": "familyfinance-windows-v374.zip"
+      "download_url": "https://raw.githubusercontent.com/Dane03/familyfinance-releases/main/familyfinance-windows-v377.zip",
+      "sha256": "6e58541fcb9efc81fec7013ce06008486e9c0d1290363cf1d8b7181da4d6c7c3",
+      "upload_as": "familyfinance-windows-v377.zip"
     }
   }
 }
