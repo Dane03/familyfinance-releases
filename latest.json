@@ -1,16 +1,16 @@
 {
-  "version": "v378",
-  "notes": "Depotabruf: Fehler „Abruf fehlgeschlagen (TypeError)“ bei der ING behoben – Depotpositionen werden jetzt übernommen.",
+  "version": "v379",
+  "notes": "Regionen je Wertpapier als Aufteilung (USA/Europa/Schwellenländer/sonstige Industrieländer), anteilig in der Asset-Allokation; Startwerte für Amundi Prime All Country World und SPDR MSCI ACWI IMI.",
   "platforms": {
     "mac": {
-      "download_url": "https://raw.githubusercontent.com/Dane03/familyfinance-releases/main/familyfinance-v378.zip",
-      "sha256": "deba4b7df399dc4281a1b340f065bb985783d3989f07bdf3784dcbf2606042de",
-      "upload_as": "familyfinance-v378.zip"
+      "download_url": "https://raw.githubusercontent.com/Dane03/familyfinance-releases/main/familyfinance-v379.zip",
+      "sha256": "7574a2065e3bbca5170a18a92b82c911472c44a4d58a2334f0a2a7e38aa0f183",
+      "upload_as": "familyfinance-v379.zip"
     },
     "windows": {
-      "download_url": "https://raw.githubusercontent.com/Dane03/familyfinance-releases/main/familyfinance-windows-v378.zip",
-      "sha256": "5375eaa5ed82d930b1fcbf09cacbc437308797a2e35f85f61b7c816c379e302f",
-      "upload_as": "familyfinance-windows-v378.zip"
+      "download_url": "https://raw.githubusercontent.com/Dane03/familyfinance-releases/main/familyfinance-windows-v379.zip",
+      "sha256": "93c935b6595e085b322464a886237fe0468bed1ae18451e798b8ea17bb9d6acc",
+      "upload_as": "familyfinance-windows-v379.zip"
     }
   }
 }
