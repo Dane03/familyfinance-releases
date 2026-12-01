@@ -1,16 +1,16 @@
 {
-  "version": "v377",
-  "notes": "Depot: Positionen kommen jetzt auch bei der ING an (Depot ohne Kontenübersicht), Abrufstatus fürs Depot; Anlageklassen je Wertpapier (Schätzung, Mischfonds, eigene Einstufung) fließen in die Asset-Allokation; kompakte Fälligkeiten-Karte.",
+  "version": "v378",
+  "notes": "Depotabruf: Fehler „Abruf fehlgeschlagen (TypeError)“ bei der ING behoben – Depotpositionen werden jetzt übernommen.",
   "platforms": {
     "mac": {
-      "download_url": "https://raw.githubusercontent.com/Dane03/familyfinance-releases/main/familyfinance-v377.zip",
-      "sha256": "e0d34b88d4b453503a86d07dcec93b818c46aca9246be8a73eb428f2f5545d2f",
-      "upload_as": "familyfinance-v377.zip"
+      "download_url": "https://raw.githubusercontent.com/Dane03/familyfinance-releases/main/familyfinance-v378.zip",
+      "sha256": "deba4b7df399dc4281a1b340f065bb985783d3989f07bdf3784dcbf2606042de",
+      "upload_as": "familyfinance-v378.zip"
     },
     "windows": {
-      "download_url": "https://raw.githubusercontent.com/Dane03/familyfinance-releases/main/familyfinance-windows-v377.zip",
-      "sha256": "6e58541fcb9efc81fec7013ce06008486e9c0d1290363cf1d8b7181da4d6c7c3",
-      "upload_as": "familyfinance-windows-v377.zip"
+      "download_url": "https://raw.githubusercontent.com/Dane03/familyfinance-releases/main/familyfinance-windows-v378.zip",
+      "sha256": "5375eaa5ed82d930b1fcbf09cacbc437308797a2e35f85f61b7c816c379e302f",
+      "upload_as": "familyfinance-windows-v378.zip"
     }
   }
 }
