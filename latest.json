@@ -1,16 +1,16 @@
 {
-  "version": "v379",
-  "notes": "Regionen je Wertpapier als Aufteilung (USA/Europa/Schwellenländer/sonstige Industrieländer), anteilig in der Asset-Allokation; Startwerte für Amundi Prime All Country World und SPDR MSCI ACWI IMI.",
+  "version": "v380",
+  "notes": "Fahrzeuge & Sachwerte mit automatischer Wertentwicklung (degressiv/linear, eigener Topf im Vermögen, Jahres-Hinweis zum Prüfen); Modernisierungen an der Immobilie (Wärmepumpe, Fenster …) erfassen und optional zum Immobilienwert rechnen.",
   "platforms": {
     "mac": {
-      "download_url": "https://raw.githubusercontent.com/Dane03/familyfinance-releases/main/familyfinance-v379.zip",
-      "sha256": "7574a2065e3bbca5170a18a92b82c911472c44a4d58a2334f0a2a7e38aa0f183",
-      "upload_as": "familyfinance-v379.zip"
+      "download_url": "https://raw.githubusercontent.com/Dane03/familyfinance-releases/main/familyfinance-v380.zip",
+      "sha256": "8f7b4cb3afdb609b8dc3615e768478a1e0704462ea8028890339dd85a37007db",
+      "upload_as": "familyfinance-v380.zip"
     },
     "windows": {
-      "download_url": "https://raw.githubusercontent.com/Dane03/familyfinance-releases/main/familyfinance-windows-v379.zip",
-      "sha256": "93c935b6595e085b322464a886237fe0468bed1ae18451e798b8ea17bb9d6acc",
-      "upload_as": "familyfinance-windows-v379.zip"
+      "download_url": "https://raw.githubusercontent.com/Dane03/familyfinance-releases/main/familyfinance-windows-v380.zip",
+      "sha256": "51747e608c696b6fc45c5446db1291b08a275647fc26099bbc63d17148d2e396",
+      "upload_as": "familyfinance-windows-v380.zip"
     }
   }
 }
