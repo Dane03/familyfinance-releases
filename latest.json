@@ -1,16 +1,16 @@
 {
-  "version": "v380",
-  "notes": "Fahrzeuge & Sachwerte mit automatischer Wertentwicklung (degressiv/linear, eigener Topf im Vermögen, Jahres-Hinweis zum Prüfen); Modernisierungen an der Immobilie (Wärmepumpe, Fenster …) erfassen und optional zum Immobilienwert rechnen.",
+  "version": "v381",
+  "notes": "Kredit-Stress-Filter im Trendsignal: Ampel aus Euro-/US-High-Yield-Spreads (FRED), Warnsignal ab 400 Bp steigend; optional Satellit bei Stress auf höchstens 50 % Aktien begrenzen.",
   "platforms": {
     "mac": {
-      "download_url": "https://raw.githubusercontent.com/Dane03/familyfinance-releases/main/familyfinance-v380.zip",
-      "sha256": "8f7b4cb3afdb609b8dc3615e768478a1e0704462ea8028890339dd85a37007db",
-      "upload_as": "familyfinance-v380.zip"
+      "download_url": "https://raw.githubusercontent.com/Dane03/familyfinance-releases/main/familyfinance-v381.zip",
+      "sha256": "d68dbbc1025c18c610a4d4c6ff99db436cf3c49890973cc0681cb79d810833ce",
+      "upload_as": "familyfinance-v381.zip"
     },
     "windows": {
-      "download_url": "https://raw.githubusercontent.com/Dane03/familyfinance-releases/main/familyfinance-windows-v380.zip",
-      "sha256": "51747e608c696b6fc45c5446db1291b08a275647fc26099bbc63d17148d2e396",
-      "upload_as": "familyfinance-windows-v380.zip"
+      "download_url": "https://raw.githubusercontent.com/Dane03/familyfinance-releases/main/familyfinance-windows-v381.zip",
+      "sha256": "e53203c9977c1762909a26f01cdcc76a3858236dcfd89e2c471037beccd035cd",
+      "upload_as": "familyfinance-windows-v381.zip"
     }
   }
 }
