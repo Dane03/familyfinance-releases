@@ -1,16 +1,16 @@
 {
-  "version": "v381",
-  "notes": "Kredit-Stress-Filter im Trendsignal: Ampel aus Euro-/US-High-Yield-Spreads (FRED), Warnsignal ab 400 Bp steigend; optional Satellit bei Stress auf höchstens 50 % Aktien begrenzen.",
+  "version": "v383",
+  "notes": "Riester: Fonds aus dem jüngsten Sutor-Auszug mit Anlageklassen und Regionen im Vorsorge-Dialog; Kredit-Spreads über die FRED-API (kostenloser Schlüssel, im Schlüsselbund), CSV-Abruf mit längerer Wartezeit.",
   "platforms": {
     "mac": {
-      "download_url": "https://raw.githubusercontent.com/Dane03/familyfinance-releases/main/familyfinance-v381.zip",
-      "sha256": "d68dbbc1025c18c610a4d4c6ff99db436cf3c49890973cc0681cb79d810833ce",
-      "upload_as": "familyfinance-v381.zip"
+      "download_url": "https://raw.githubusercontent.com/Dane03/familyfinance-releases/main/familyfinance-v383.zip",
+      "sha256": "adb1536bdb86f07a005ce75feb1553875a3224af3df95b7faf82b1743ce51f45",
+      "upload_as": "familyfinance-v383.zip"
     },
     "windows": {
-      "download_url": "https://raw.githubusercontent.com/Dane03/familyfinance-releases/main/familyfinance-windows-v381.zip",
-      "sha256": "e53203c9977c1762909a26f01cdcc76a3858236dcfd89e2c471037beccd035cd",
-      "upload_as": "familyfinance-windows-v381.zip"
+      "download_url": "https://raw.githubusercontent.com/Dane03/familyfinance-releases/main/familyfinance-windows-v383.zip",
+      "sha256": "7f36c9664cf1cb2ed8183abd7df073ecb70ea2f0980efdf265a82c20586879a2",
+      "upload_as": "familyfinance-windows-v383.zip"
     }
   }
 }
