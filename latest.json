@@ -1,16 +1,16 @@
 {
-  "version": "v383",
-  "notes": "Riester: Fonds aus dem jüngsten Sutor-Auszug mit Anlageklassen und Regionen im Vorsorge-Dialog; Kredit-Spreads über die FRED-API (kostenloser Schlüssel, im Schlüsselbund), CSV-Abruf mit längerer Wartezeit.",
+  "version": "v384",
+  "notes": "Riester zählt in Asset-Allokation und Vermögenskuchen (Fonds laut Auszug), Vertragswert aus dem jüngsten Auszug, neuer Auszug wird beim Hochladen sofort eingelesen; Chatbot kennt Wertpapiere, Anlage-Aufteilung, Trendsignal und Kredit-Ampel.",
   "platforms": {
     "mac": {
-      "download_url": "https://raw.githubusercontent.com/Dane03/familyfinance-releases/main/familyfinance-v383.zip",
-      "sha256": "adb1536bdb86f07a005ce75feb1553875a3224af3df95b7faf82b1743ce51f45",
-      "upload_as": "familyfinance-v383.zip"
+      "download_url": "https://raw.githubusercontent.com/Dane03/familyfinance-releases/main/familyfinance-v384.zip",
+      "sha256": "a13381f81c74a97cd456b9d2cbff157b31e962f51d062f350546887af34cee88",
+      "upload_as": "familyfinance-v384.zip"
     },
     "windows": {
-      "download_url": "https://raw.githubusercontent.com/Dane03/familyfinance-releases/main/familyfinance-windows-v383.zip",
-      "sha256": "7f36c9664cf1cb2ed8183abd7df073ecb70ea2f0980efdf265a82c20586879a2",
-      "upload_as": "familyfinance-windows-v383.zip"
+      "download_url": "https://raw.githubusercontent.com/Dane03/familyfinance-releases/main/familyfinance-windows-v384.zip",
+      "sha256": "292ef204a4397f3322070dcf6240aab607ed4033015ab82bd531c0e87d35c5d9",
+      "upload_as": "familyfinance-windows-v384.zip"
     }
   }
 }
