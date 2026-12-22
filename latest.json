@@ -1,16 +1,16 @@
 {
-  "version": "v384",
-  "notes": "Riester zählt in Asset-Allokation und Vermögenskuchen (Fonds laut Auszug), Vertragswert aus dem jüngsten Auszug, neuer Auszug wird beim Hochladen sofort eingelesen; Chatbot kennt Wertpapiere, Anlage-Aufteilung, Trendsignal und Kredit-Ampel.",
+  "version": "v386",
+  "notes": "Neues Menü: Geld, Planen, Verstehen, am iPhone mit Leiste unten. Übersicht mit Gesamtvermögen und Monatsüberschuss. Neu: Liquidität mit Kontostand-Prognose bis 1 Jahr, tiefstem Stand, „Was wäre wenn“ und Reserve-Hinweis. Chatbot jetzt über 💬 in der Kopfzeile.",
   "platforms": {
     "mac": {
-      "download_url": "https://raw.githubusercontent.com/Dane03/familyfinance-releases/main/familyfinance-v384.zip",
-      "sha256": "a13381f81c74a97cd456b9d2cbff157b31e962f51d062f350546887af34cee88",
-      "upload_as": "familyfinance-v384.zip"
+      "download_url": "https://raw.githubusercontent.com/Dane03/familyfinance-releases/main/familyfinance-v386.zip",
+      "sha256": "dde298cafc4e35684f5fa03bc395f8a0a4c9e0f0363faec4d48e8a75d3ce927c",
+      "upload_as": "familyfinance-v386.zip"
     },
     "windows": {
-      "download_url": "https://raw.githubusercontent.com/Dane03/familyfinance-releases/main/familyfinance-windows-v384.zip",
-      "sha256": "292ef204a4397f3322070dcf6240aab607ed4033015ab82bd531c0e87d35c5d9",
-      "upload_as": "familyfinance-windows-v384.zip"
+      "download_url": "https://raw.githubusercontent.com/Dane03/familyfinance-releases/main/familyfinance-windows-v386.zip",
+      "sha256": "21a0171e5f861139510b75469a515e75d1ef95310cc8f319ba0f2d6dfd4ba8a8",
+      "upload_as": "familyfinance-windows-v386.zip"
     }
   }
 }
