@@ -1,16 +1,16 @@
 {
-  "version": "v389",
-  "notes": "Altes Menü und Dashboard mit Einnahmen, Fixkosten und Überschuss sind zurück. Energie-Dashboard im gleichen Aufbau wie die anderen Seiten.",
+  "version": "v390",
+  "notes": "iPhone: Kopfzeile in einer Zeile. Demo-Modus und Abmelden liegen dort jetzt in den Einstellungen.",
   "platforms": {
     "mac": {
-      "download_url": "https://raw.githubusercontent.com/Dane03/familyfinance-releases/main/familyfinance-v389.zip",
-      "sha256": "e5be5cefbaa14fd6a3e57fda01ec27617009fc4cd692a7c5b0d6011b3f450d3c",
-      "upload_as": "familyfinance-v389.zip"
+      "download_url": "https://raw.githubusercontent.com/Dane03/familyfinance-releases/main/familyfinance-v390.zip",
+      "sha256": "3a9c3a625ac9599d686f95b31bfcec81b7885ec8749a01d806593c310e0549fb",
+      "upload_as": "familyfinance-v390.zip"
     },
     "windows": {
-      "download_url": "https://raw.githubusercontent.com/Dane03/familyfinance-releases/main/familyfinance-windows-v389.zip",
-      "sha256": "c2a18564d47c683e467cd4c291dbc6f31e2d247769965de91d31c7f7319ac1e3",
-      "upload_as": "familyfinance-windows-v389.zip"
+      "download_url": "https://raw.githubusercontent.com/Dane03/familyfinance-releases/main/familyfinance-windows-v390.zip",
+      "sha256": "7862c4aebbadc4aca12833cbe567c4abe21fe445d183a9cda4eaccb7ab859f11",
+      "upload_as": "familyfinance-windows-v390.zip"
     }
   }
 }
