@@ -1,16 +1,16 @@
 {
-  "version": "v390",
-  "notes": "iPhone: Kopfzeile in einer Zeile. Demo-Modus und Abmelden liegen dort jetzt in den Einstellungen.",
+  "version": "v391",
+  "notes": "iPhone: oben den Bereich wählen (Finanzen, Vorsorge, Energy Monitor), unten dessen Seiten. Mac: Menü links ohne Lücken, alle Seiten sichtbar.",
   "platforms": {
     "mac": {
-      "download_url": "https://raw.githubusercontent.com/Dane03/familyfinance-releases/main/familyfinance-v390.zip",
-      "sha256": "3a9c3a625ac9599d686f95b31bfcec81b7885ec8749a01d806593c310e0549fb",
-      "upload_as": "familyfinance-v390.zip"
+      "download_url": "https://raw.githubusercontent.com/Dane03/familyfinance-releases/main/familyfinance-v391.zip",
+      "sha256": "cb8735e46cf0ac13906bf516f6491ed2563a44b4b5f6780203d7a463cebe6e4b",
+      "upload_as": "familyfinance-v391.zip"
     },
     "windows": {
-      "download_url": "https://raw.githubusercontent.com/Dane03/familyfinance-releases/main/familyfinance-windows-v390.zip",
-      "sha256": "7862c4aebbadc4aca12833cbe567c4abe21fe445d183a9cda4eaccb7ab859f11",
-      "upload_as": "familyfinance-windows-v390.zip"
+      "download_url": "https://raw.githubusercontent.com/Dane03/familyfinance-releases/main/familyfinance-windows-v391.zip",
+      "sha256": "bef55aef88909078962a49df12b0f70e0852003a9173dc5c1984f1a3c5928ae0",
+      "upload_as": "familyfinance-windows-v391.zip"
     }
   }
 }
