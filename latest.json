@@ -1,16 +1,16 @@
 {
-  "version": "v387",
-  "notes": "iPhone: Umschalter Finanzen, Vorsorge, Energie oben, die Leiste unten zeigt die Seiten des gewählten Bereichs. „Mehr“ entfällt, Chatbot und Einstellungen liegen in der Kopfzeile.",
+  "version": "v389",
+  "notes": "Altes Menü und Dashboard mit Einnahmen, Fixkosten und Überschuss sind zurück. Energie-Dashboard im gleichen Aufbau wie die anderen Seiten.",
   "platforms": {
     "mac": {
-      "download_url": "https://raw.githubusercontent.com/Dane03/familyfinance-releases/main/familyfinance-v387.zip",
-      "sha256": "3222b82accb1d7d7a2376c71241c0596c7d393f5af4760fbaee943a60aef1408",
-      "upload_as": "familyfinance-v387.zip"
+      "download_url": "https://raw.githubusercontent.com/Dane03/familyfinance-releases/main/familyfinance-v389.zip",
+      "sha256": "e5be5cefbaa14fd6a3e57fda01ec27617009fc4cd692a7c5b0d6011b3f450d3c",
+      "upload_as": "familyfinance-v389.zip"
     },
     "windows": {
-      "download_url": "https://raw.githubusercontent.com/Dane03/familyfinance-releases/main/familyfinance-windows-v387.zip",
-      "sha256": "e539facc6a4d469ef87c78d4a7a17f203cf51a408995dc9a92df98d3de33a3b0",
-      "upload_as": "familyfinance-windows-v387.zip"
+      "download_url": "https://raw.githubusercontent.com/Dane03/familyfinance-releases/main/familyfinance-windows-v389.zip",
+      "sha256": "c2a18564d47c683e467cd4c291dbc6f31e2d247769965de91d31c7f7319ac1e3",
+      "upload_as": "familyfinance-windows-v389.zip"
     }
   }
 }
