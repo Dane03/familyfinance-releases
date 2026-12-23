@@ -1,16 +1,16 @@
 {
-  "version": "v386",
-  "notes": "Neues Menü: Geld, Planen, Verstehen, am iPhone mit Leiste unten. Übersicht mit Gesamtvermögen und Monatsüberschuss. Neu: Liquidität mit Kontostand-Prognose bis 1 Jahr, tiefstem Stand, „Was wäre wenn“ und Reserve-Hinweis. Chatbot jetzt über 💬 in der Kopfzeile.",
+  "version": "v387",
+  "notes": "iPhone: Umschalter Finanzen, Vorsorge, Energie oben, die Leiste unten zeigt die Seiten des gewählten Bereichs. „Mehr“ entfällt, Chatbot und Einstellungen liegen in der Kopfzeile.",
   "platforms": {
     "mac": {
-      "download_url": "https://raw.githubusercontent.com/Dane03/familyfinance-releases/main/familyfinance-v386.zip",
-      "sha256": "dde298cafc4e35684f5fa03bc395f8a0a4c9e0f0363faec4d48e8a75d3ce927c",
-      "upload_as": "familyfinance-v386.zip"
+      "download_url": "https://raw.githubusercontent.com/Dane03/familyfinance-releases/main/familyfinance-v387.zip",
+      "sha256": "3222b82accb1d7d7a2376c71241c0596c7d393f5af4760fbaee943a60aef1408",
+      "upload_as": "familyfinance-v387.zip"
     },
     "windows": {
-      "download_url": "https://raw.githubusercontent.com/Dane03/familyfinance-releases/main/familyfinance-windows-v386.zip",
-      "sha256": "21a0171e5f861139510b75469a515e75d1ef95310cc8f319ba0f2d6dfd4ba8a8",
-      "upload_as": "familyfinance-windows-v386.zip"
+      "download_url": "https://raw.githubusercontent.com/Dane03/familyfinance-releases/main/familyfinance-windows-v387.zip",
+      "sha256": "e539facc6a4d469ef87c78d4a7a17f203cf51a408995dc9a92df98d3de33a3b0",
+      "upload_as": "familyfinance-windows-v387.zip"
     }
   }
 }
